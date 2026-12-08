@@ -1,3 +1,5 @@
+[**Power BI portfolio · Employee onboarding and day-one readiness**](Onboarding/README.md)
+
  IT Employee & Asset Management Database
 A relational SQL database project simulating a real enterprise IT environment — built to
 demonstrate practical SQL skills including schema design, JOIN queries, aggregations, and

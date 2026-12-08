@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.1.0/schema.json",
+  "name": "0000000000000000000f",
+  "position": {
+    "x": 16,
+    "y": 450,
+    "width": 1240,
+    "height": 255,
+    "z": 15,
+    "tabOrder": 15
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Department"
+                }
+              },
+              "queryRef": "Hires.Department"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Starts"
+                }
+              },
+              "queryRef": "Hires.Starts"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Ready rate"
+                }
+              },
+              "queryRef": "Hires.Ready rate"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Delayed"
+                }
+              },
+              "queryRef": "Hires.Delayed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Late accounts"
+                }
+              },
+              "queryRef": "Hires.Late accounts"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Late devices"
+                }
+              },
+              "queryRef": "Hires.Late devices"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Hires"
+                    }
+                  },
+                  "Property": "Late permissions"
+                }
+              },
+              "queryRef": "Hires.Late permissions"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Compare counts alongside rates'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
